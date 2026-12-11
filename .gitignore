@@ -32,3 +32,17 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# Coq / OCaml build outputs
+build/
+bin/
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+*.cmi
+*.cmx
+*.o
+*.cmxa
+bench/data/
